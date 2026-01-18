@@ -1,0 +1,8 @@
+-r requirements-dev.txt
+mypy==0.982
+flake8==5.0.4
+sphinx
+sphinx-argparse
+sphinx_autodoc_typehints
+sphinx-rtd-theme
+pystemmer
