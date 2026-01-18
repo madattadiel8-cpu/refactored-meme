@@ -1,0 +1,2 @@
+debian/bitu.ini /etc/uwsgi/apps-available/
+scripts/bitu /usr/bin/

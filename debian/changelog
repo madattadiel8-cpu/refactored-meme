@@ -1,0 +1,207 @@
+bitu (0.1.13) bookworm-wikimedia; urgency=low
+
+  * Improvements to Docker containers.
+  * sk-ecdsa-sha2-nistp256@openssh.com are now allowed as default.
+  * New management command for creating account activation links.
+  * Prevent duplicate permission requests (T403691).
+
+ -- Simon Lyngshede <slyngshede@wikimedia.org>  Thu, 18 Sep 2025 08:50:25 +0200
+
+bitu (0.1.12) bookworm-wikimedia; urgency=low
+
+  [Antoine Musso]
+  * Improvements to Gerrit account blocking
+  * Block Gerrit users with uid rather than cn
+  [Simon Lyngshede]
+  * Pagination for permission request approval log.
+  * Provide approver comments in email to users.
+  * Fix redirect on login. Ensure that OIDC redirects correctly after sign in.
+  * Inform users that new permissions require reauthentication with OIDC.
+  * Management command for generating account activation link.
+
+ -- Simon Lyngshede <slyngshede@wikimedia.org>  Tue, 27 Apr 2025 13:42:03 +0200
+
+bitu (0.1.11) bookworm-wikimedia; urgency=low
+
+  * Fixes docker builds. No functional changes.
+
+ -- Simon Lyngshede <slyngshede@wikimedia.org>  Thu, 10 Apr 2025 16:35:51 +0200
+
+bitu (0.1.10) bookworm-wikimedia; urgency=low
+
+  * Allow managers to approve their own permission requests.
+
+ -- Simon Lyngshede <slyngshede@wikimedia.org>  Mon, 07 Apr 2025 10:29:30 +0200
+
+bitu (0.1.9) bookworm-wikimedia; urgency=low
+
+  [Antoine Musso]
+  * Fixed Gerrit integration which was no blocking/unblocking.
+  * Simplify invocation of clients integrations
+  [Simon Lyngshede]
+  * Rewrite query for the permission log, to increase speed.
+  * Prevent request of unconfigured permission (T390837)
+
+ -- Simon Lyngshede <slyngshede@wikimedia.org>  Mon, 02 Apr 2025 12:41:41 +0200
+
+bitu (0.1.8) bookworm-wikimedia; urgency=low
+
+  * Remove the ticket field in permission request form.
+  * Handle missing input on account blocking, leading to a http 500 error.
+
+ -- Simon Lyngshede <slyngshede@wikimedia.org>  Mon, 31 Mar 2025 09:38:49 +0200
+
+bitu (0.1.7) bookworm-wikimedia; urgency=low
+
+  * Fix bug in account blocking/unblocking (T385947).
+  * Add new LDAP group membership validator.
+  * Improvements to permission approval flow.
+  * Add support email to password reset page.
+
+ -- Simon Lyngshede <slyngshede@wikimedia.org>  Mon, 11 Mar 2025 12:24:52 +0200
+
+bitu (0.1.6) bookworm-wikimedia; urgency=low
+
+  * Fix spelling in notification emails.
+
+ -- Simon Lyngshede <slyngshede@wikimedia.org>  Wed, 18 Dec 2024 08:32:02 +0200
+
+bitu (0.1.5) bookworm-wikimedia; urgency=low
+
+  * Improvements to workflow and language in permission handling.
+  * Add new username validator, to prevent emails being used as a username.
+  * New contact email address for help at the Wikimedia Foundation.
+
+ -- Simon Lyngshede <slyngshede@wikimedia.org>  Wed, 17 Dec 2024 09:14:22 +0200
+
+bitu (0.1.4) bookworm-wikimedia; urgency=low
+
+  * Use passlib for password hashing on password reset.
+  * Disable admin interface in production.
+  * Prevent context leak via window.opener.
+  * Update notification handling for permission requests.
+  * Improvements to a number of texts.
+
+ -- Simon Lyngshede <slyngshede@wikimedia.org>  Wed, 11 Dec 2024 09:29:50 +0200
+
+bitu (0.1.3) bookworm-wikimedia; urgency=low
+
+  * Disable authentication for username API.
+  * Allow multiple account managers LDAP groups.
+  * Remove potential caching issue with permission info.
+  * Show LDAP CommonName as username in menu.
+  * Show LDAP status for users in account blocking UI.
+  * Fix bug in password update form, where passlib would not recognize hashing algoritm.
+
+ -- Simon Lyngshede <slyngshede@wikimedia.org>  Wed, 04 Dec 2024 08:52:17 +0200
+
+bitu (0.1.2) bookworm-wikimedia; urgency=low
+
+  * Improve LDAP account unblocking error handling.
+  * Allow permissions to be prevalidated.
+  * Allow account managers to be defined in LDAP.
+  * Automatically attempt to validate permission requests on creation.
+
+ -- Simon Lyngshede <slyngshede@wikimedia.org>  Thu, 24 Oct 2024 08:53:15 +0200
+
+bitu (0.1.1) bookworm-wikimedia; urgency=low
+
+  * Minor UI improvements.
+  * Account managers can now be defined as an LDAP group.
+  * Unbreak account unblocking.
+  * Disable unused validators.
+  * Show user names of admins in public block log.
+  * Fix error in anonymous check in menu.
+
+ -- Simon Lyngshede <slyngshede@wikimedia.org>  Thu, 24 Oct 2024 08:34:16 +0000
+
+bitu (0.1.0) bookworm-wikimedia; urgency=low
+
+  * Minor UI improvements.
+  * Fix menu bug on mobile (T376108).
+  * Fix email update bug (T346601).
+  * Allow users to change their password (T365370).
+  * Public log for blocking and unblocking actions (T376991).
+  * Improve code for permission requests reduce latency.
+
+ -- Simon Lyngshede <slyngshede@wikimedia.org>  Thu, 24 Oct 2024 09:36:28 +0000
+
+bitu (0.0.9) bookworm-wikimedia; urgency=low
+
+  * Improvements and bugfixes for SSH key management (T366525).
+  * New module for managing permissions/LDAP group membership requests (T340720).
+  * Added account blocking functionality to the wikimedia module (T359820).
+
+ -- Simon Lyngshede <slyngshede@wikimedia.org>  Wed, 24 Sep 2024 09:03:45 +0000
+
+bitu (0.0.8) bookworm-wikimedia; urgency=low
+
+  * Fix Mobile display of SSH keys.
+  * Include interface for managing API tokens.
+  * Associate SSH keys with systems on upload.
+
+ -- Simon Lyngshede <slyngshede@wikimedia.org>  Wed, 27 May 2024 09:44:23 +0000
+
+bitu (0.0.7) bookworm-wikimedia; urgency=low
+
+  * Workflow improvements for SSH key management (T360966).
+  * Fix inconsistent navbar height (T360520).
+  * Add API for validating usernames (T361066).
+  * Add API for checking IP blocklist (T361066).
+  * Improved key duplicate detection (T359532).
+
+ -- Simon Lyngshede <slyngshede@wikimedia.org>  Wed, 24 Apr 2024 14:13:57 +0000
+
+bitu (0.0.6-2) bookworm-wikimedia; urgency=low
+
+  * Add svg files to packages.
+
+ -- Simon Lyngshede <slyngshede@wikimedia.org>  Wed, 3 Apr 2024 09:28:50 +0000
+
+bitu (0.0.6-1) bookworm-wikimedia; urgency=low
+
+  * Allow SSH key enable on upload (T359543).
+  * Improve wording on password reset (T356409)
+  * Allow viewing of full SSH key from UI (T351140)
+  * Provide more context on account creation (T353584)
+  * Footer with useful links (T351137)
+  * Unique titles on pages (T351136)
+  * Better error message when cookies are disabled (T348435)
+  * Avoid overwriting unix usernames in signup form (T347635)
+  * Fix regex that would generate invalid unix usernames (T347634)
+  * Load SSH keys from backends on page view (T360634)
+  * General design improvements (T355205)
+
+ -- Simon Lyngshede <slyngshede@wikimedia.org>  Thu, 21 Mar 2024 13:55:15 +0000
+
+bitu (0.0.5-1) bookworm-wikimedia; urgency=low
+
+  * Reintroduce an updated capitalization for CN (T355615).
+
+ -- Simon Lyngshede <slyngshede@wikimedia.org>  Tue, 23 Jan 2024 10:53:00 +0000
+
+bitu (0.0.4-1) bookworm-wikimedia; urgency=low
+
+  * Remove capitalization of usernames (CN and SN) in LDAP.
+  * Fix bug where SSH keys in some cases did not get synced to LDAP.
+
+ -- Simon Lyngshede <slyngshede@wikimedia.org>  Mon, 15 Jan 2024 15:21:00 +0000
+
+bitu (0.0.3-1) unstable; urgency=medium
+
+  * Stricter access control when activating/deactivating SSH keys.
+
+ -- Simon Lyngshede <slyngshede@wikimedia.org>  Tue, 14 Nov 2023 08:33:42 +0000
+
+bitu (0.0.2-2) unstable; urgency=low
+
+  * Support for SSH key management
+  * Switch from Bulma to Codex for CSS
+
+ -- Simon Lyngshede <slyngshede@wikimedia.org>  Tue, 31 Oct 2023 11:04:45 +0100
+
+bitu (0.0.1-4) unstable; urgency=low
+
+  * Initial release.
+
+ -- Simon Lyngshede <slyngshede@wikimedia.org>  Wed, 06 Sep 2023 06:25:51 +0200
