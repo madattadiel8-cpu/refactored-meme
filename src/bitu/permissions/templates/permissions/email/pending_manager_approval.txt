@@ -1,0 +1,14 @@
+{% load i18n %}
+{% blocktrans %}
+You are receiving this notification as an approver for one or several access groups.
+You currently have pending access requests in Bitu, the Wikimedia Identity Manager.
+{% endblocktrans %}
+
+{% blocktrans with user=request.user.get_username permission=request.permission.name comment=request.comment date=request.created %}
+* {{ user }} has requested access to {{ permission }} on {{ date }}
+  comment: {{ comment }}
+{% endblocktrans %}
+
+{% blocktrans with uri=uri %}
+These access requests can be approved or rejected here: {{ uri }}
+{% endblocktrans%}
